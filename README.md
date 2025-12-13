@@ -1,54 +1,49 @@
 
-
 ```markdown
-<h1 align="center">📩 Spam SMS Detection</h1>
+# 📩 Spam SMS Detection
 
-<p align="center">
-  <b>Machine Learning–based system to classify SMS messages as Spam or Ham using NLP techniques</b>
-</p>
+**Machine Learning–based system to classify SMS messages as Spam or Ham using NLP techniques**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-ML-blue?logo=python">
-  <img src="https://img.shields.io/badge/NLP-Text%20Classification-green">
-  <img src="https://img.shields.io/badge/Status-Completed-success">
-</p>
+![Python](https://img.shields.io/badge/Python-ML-blue?logo=python)
+![NLP](https://img.shields.io/badge/NLP-Text%20Classification-green)
+![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ---
 
 ## 📌 Overview
 
 Spam messages are a growing issue in modern communication systems.  
-This project implements a **Machine Learning–based Spam SMS Detection system** that automatically classifies incoming messages as **Spam** or **Ham (Not Spam)** using **Natural Language Processing (NLP)** techniques.
+This project implements a **Machine Learning–based Spam SMS Detection system** that automatically classifies SMS messages as **Spam** or **Ham (Not Spam)** using **Natural Language Processing (NLP)**.
 
-It demonstrates the **complete end-to-end ML workflow**, making it ideal for learning, interviews, and academic projects.
+It demonstrates a **complete end-to-end ML workflow**, making it ideal for learning, interviews, and academic projects.
 
 ---
 
 ## ✨ Key Features
 
-✔️ SMS text preprocessing using NLP  
-✔️ Feature extraction with **Bag of Words / TF-IDF**  
-✔️ Supervised machine learning classification  
-✔️ High accuracy and efficient performance  
-✔️ Beginner-friendly and well-structured  
+- SMS text preprocessing using NLP
+- Feature extraction with **Bag of Words / TF-IDF**
+- Supervised machine learning classification
+- High accuracy and efficient performance
+- Clean and beginner-friendly structure
 
 ---
 
 ## 🧠 Machine Learning Workflow
 
-1️⃣ Data Cleaning & Preparation  
-2️⃣ Text Preprocessing  
+1. Data Cleaning  
+2. Text Preprocessing  
    - Lowercasing  
    - Removing punctuation  
    - Stopword removal  
    - Stemming  
-3️⃣ Feature Extraction  
+3. Feature Extraction  
    - Bag of Words  
-   - TF-IDF Vectorization  
-4️⃣ Model Training  
+   - TF-IDF  
+4. Model Training  
    - Naive Bayes / Logistic Regression  
-5️⃣ Model Evaluation  
-   - Accuracy Score  
+5. Model Evaluation  
+   - Accuracy  
    - Confusion Matrix  
 
 ---
@@ -58,8 +53,8 @@ It demonstrates the **complete end-to-end ML workflow**, making it ideal for lea
 | Category | Tools |
 |--------|------|
 | Language | Python |
-| ML Library | Scikit-learn |
-| Data Handling | Pandas, NumPy |
+| ML | Scikit-learn |
+| Data | Pandas, NumPy |
 | NLP | NLTK |
 | Visualization | Matplotlib, Seaborn |
 
@@ -67,10 +62,10 @@ It demonstrates the **complete end-to-end ML workflow**, making it ideal for lea
 
 ## 📊 Dataset
 
-- **SMS Spam Collection Dataset** (Publicly available)
+- **SMS Spam Collection Dataset**
 - Labeled messages:
-  - 📌 Spam
-  - 📌 Ham (Not Spam)
+  - Spam
+  - Ham (Not Spam)
 
 ---
 
@@ -79,60 +74,56 @@ It demonstrates the **complete end-to-end ML workflow**, making it ideal for lea
 ```
 
 spam-sms-detection/
-│
-├── dataset/
-├── spam_sms_detection.ipynb
-├── requirements.txt
+├── spam.csv
+├── spam_classifier_model.pkl
+├── tfidf_vectorizer.pkl
 └── README.md
 
 ````
 
 ---
 
-## ⚙️ Installation & Usage
+## ⚙️ How to Run
 
-### 🔹 Clone the Repository
 ```bash
 git clone https://github.com/Unknowncoder3/spam-sms-detection.git
 cd spam-sms-detection
 ````
 
-### 🔹 Install Dependencies
-
 ```bash
 pip install -r requirements.txt
 ```
 
-### 🔹 Run the Project
-
-```bash
-jupyter notebook
-```
-
-Open `spam_sms_detection.ipynb` to explore the model.
+Run the notebook or load the model files for prediction.
 
 ---
 
 ## 📈 Results
 
-* Achieved **high classification accuracy**
-* Efficient spam detection using NLP-based features
-
-> *Exact accuracy may vary depending on preprocessing and model selection.*
+* High accuracy in detecting spam SMS
+* Effective NLP-based classification
 
 ---
 
-## 🚀 Future Enhancements
+## 🚀 Future Improvements
 
-🔹 Deploy as a **Web App** using Streamlit or Flask
-🔹 Experiment with **SVM, Random Forest, or Deep Learning models**
-🔹 Real-time SMS classification
-🔹 Hyperparameter tuning for better performance
+* Deploy using **Streamlit / Flask**
+* Try **SVM or Deep Learning models**
+* Real-time SMS classification
+* Hyperparameter tuning
 
 ---
 
 ## 👨‍💻 Author
 
 **Snehasish Das**
-🎓 Final Year CSBS Student
-🔗 GitHub: [https://github.com/Unknowncoder3](https://github.com/Unknowncoder3)
+Final Year CSBS Student
+GitHub: [https://github.com/Unknowncoder3](https://github.com/Unknowncoder3)
+
+⭐ If you found this useful, please star the repository!
+
+
+
+
+I’ll do it step-by-step with you 👌
+```
