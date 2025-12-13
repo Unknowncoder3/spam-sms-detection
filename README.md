@@ -133,29 +133,7 @@ Feel free to fork the repository and submit a pull request.
 ## 📬 Contact
 
 **Snehasish Das**
-📧 Email: *[your-email@example.com](mailto:your-email@example.com)*
+📧 Email: *[snehasishdas146@gmail.com.com](mailto:snehasishdas146@gmail.com)*
 🔗 GitHub: [https://github.com/Unknowncoder3](https://github.com/Unknowncoder3)
 
-⭐ If you found this project helpful, don’t forget to star the repository!
 
-```
-
----
-
-## 🔥 Why This README Works
-✔ Recruiter-friendly  
-✔ Shows ML + NLP knowledge  
-✔ Clean structure  
-✔ Easy to understand  
-✔ Looks professional on GitHub  
-
----
-
-If you want, I can also:
-- Add **badges (accuracy, Python version)**
-- Convert this into a **Streamlit web app**
-- Improve notebook comments for interviews
-- Optimize it for **resume & placement discussion**
-
-Just tell me 💬
-```
