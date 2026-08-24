@@ -1,72 +1,51 @@
+# 📩 Spam SMS Detection
 
-```markdown
-# 📩 Spam SMS Detection System
+<p align="center">
+  <b>NLP classification pipeline for identifying spam and legitimate SMS messages.</b>
+</p>
 
-An **end-to-end Machine Learning application** that detects spam SMS messages using **Natural Language Processing (NLP)** and supervised learning techniques.  
-Designed with a production mindset — from preprocessing and feature engineering to model persistence and reuse.
-
----
-
-## 🎯 Business Problem
-
-Spam SMS messages lead to:
-- Poor user experience
-- Security risks (phishing & fraud)
-- Manual filtering inefficiencies
-
-Traditional rule-based filtering fails to generalize well.  
-This project addresses the problem using **data-driven machine learning**.
+<p align="center">
+  <a href="https://github.com/Unknowncoder3/spam-sms-detection">Repository</a>
+</p>
 
 ---
 
-## 💡 Solution Overview
+## 📌 Problem
 
-Built an NLP-based classification system that:
-- Cleans and preprocesses raw SMS text
-- Converts text into numerical features using **TF-IDF**
-- Trains a supervised ML model to classify messages as:
-  - **Spam**
-  - **Ham (Not Spam)**
-
-The trained model and vectorizer are serialized for reuse, making the system **deployment-ready**.
+Spam messages can contain unwanted advertising, phishing attempts and other potentially harmful content. Manual filtering does not scale, so this project explores a supervised machine-learning approach to classify SMS text automatically.
 
 ---
 
-## 🧠 System Architecture
+## 💡 Solution
 
-```
+The project uses a text-classification pipeline that:
 
-Raw SMS Text
-↓
-Text Preprocessing (NLP)
-↓
+1. Loads labelled SMS data.
+2. Cleans and preprocesses the text.
+3. Converts text into numerical features with **TF-IDF**.
+4. Applies a supervised classifier.
+5. Serializes the trained model and vectorizer for reuse.
+
+```text
+SMS Message
+    ↓
+Text Preprocessing
+    ↓
 TF-IDF Vectorization
-↓
+    ↓
 ML Classifier
-↓
-Spam / Ham Prediction
-
+    ↓
+Spam / Ham
 ```
-
----
-
-## 🔍 Key Features
-
-- NLP-based text preprocessing
-- TF-IDF feature extraction
-- Supervised classification
-- Model & vectorizer serialization (`.pkl`)
-- Lightweight and efficient
-- Easily extendable to a web app or API
 
 ---
 
 ## 🧰 Tech Stack
 
-| Category | Tools |
-|--------|------|
+| Area | Tools |
+|---|---|
 | Language | Python |
-| ML | Scikit-learn |
+| Machine Learning | Scikit-learn |
 | NLP | NLTK |
 | Data | Pandas, NumPy |
 | Visualization | Matplotlib |
@@ -75,74 +54,94 @@ Spam / Ham Prediction
 
 ## 📊 Dataset
 
-- **SMS Spam Collection Dataset**
-- Publicly available
-- Labeled SMS messages:
-  - Spam
-  - Ham
+The project uses the **SMS Spam Collection** dataset with labelled messages in two classes:
+
+- `spam`
+- `ham` (legitimate/non-spam)
+
+The dataset is suitable for demonstrating the fundamentals of supervised text classification.
 
 ---
 
-## 📁 Project Structure
+## 📂 Repository Structure
 
-```
-
+```text
 spam-sms-detection/
 ├── spam.csv
 ├── spam_classifier_model.pkl
 ├── tfidf_vectorizer.pkl
 ├── spam_sms_detection.ipynb
+├── requirements.txt
 └── README.md
-
-````
+```
 
 ---
 
-## ⚙️ How to Run Locally
+## ⚙️ Run Locally
 
 ```bash
 git clone https://github.com/Unknowncoder3/spam-sms-detection.git
 cd spam-sms-detection
-````
+python -m venv .venv
+```
+
+Activate the environment and install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Load the model and vectorizer to make predictions programmatically.
+The saved classifier and vectorizer can then be loaded for inference, or the notebook can be used to reproduce the training workflow.
 
 ---
 
-## 📈 Model Evaluation
+## 📈 Evaluation
 
-* Achieved high accuracy on test data
-* Effective spam detection using NLP-based features
-* Low inference time, suitable for real-time use
+The project evaluates a supervised classifier on held-out SMS data.
 
-> Performance may vary depending on dataset split and preprocessing choices.
+For a production-quality spam filter, accuracy alone should not be treated as sufficient. Useful metrics include:
+
+- Precision
+- Recall
+- F1-score
+- Confusion matrix
+- False-positive rate
+
+> Reported performance depends on the dataset split, preprocessing pipeline and classifier configuration. No unsupported accuracy number is claimed here.
 
 ---
 
-## 🚀 Future Improvements
+## 🎯 Skills Demonstrated
 
-* Deploy as a **Streamlit / Flask web app**
-* Experiment with **SVM or Deep Learning models**
-* Add REST API for real-time predictions
-* Improve accuracy via hyperparameter tuning
+- Natural language preprocessing
+- TF-IDF feature engineering
+- Supervised classification
+- Model persistence
+- Python data processing
+- ML workflow design
+- Notebook-based experimentation
+
+---
+
+## 🔮 Future Improvements
+
+- Compare multiple classifiers
+- Add cross-validation
+- Perform systematic hyperparameter tuning
+- Add precision/recall/F1 dashboard
+- Deploy as a Streamlit or Flask application
+- Add REST API inference
+- Test robustness against obfuscated spam text
 
 ---
 
 ## 👨‍💻 Author
 
-**Snehasish Das**
-Final Year CSBS Student
-GitHub: [https://github.com/Unknowncoder3](https://github.com/Unknowncoder3)
+**Snehasish Das** — Data Analyst | Applied AI Developer
 
-⭐ If you find this project useful, consider starring the repository.
+- GitHub: https://github.com/Unknowncoder3
+- LinkedIn: https://www.linkedin.com/in/snehasish-das-b75a551b0/
 
+---
 
-
-
-
-Just say the word — we’ll build it like pros 💪
-```
+⭐ Explore the notebook and model artifacts to see the complete NLP classification workflow.
